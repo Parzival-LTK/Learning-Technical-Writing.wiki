@@ -28,6 +28,6 @@ Here's how one goes about creating a new title and subtitle on your Wiki page:
 - On your new Wiki page, you'll find the Ribbons designed to help you format your writings excellently just below the "Write" and "Preview" tabs.
 - On these Ribbons, h1 stands for Heading 1 and h2 stands for Heading 2.
 - Heading 1 defines your titles, and Heading 2, your subtitles.
-## Creating a Table
+## Creating a Table   
 Here, we'll learn how to create a table on GitHub Wiki:
-- 
+- First off, 
