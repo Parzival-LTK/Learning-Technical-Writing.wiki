@@ -1,7 +1,7 @@
 Welcome to the Learning-Technical-Writing wiki!
 # Hi There!
-Welcome to my first Markdown page on GitHub.  
-Today, I'll be learning the basics of Technical Writing on GitHub with Jordan Stanchev. It promises to be fun.
+Welcome to our first Markdown page on GitHub.  
+Today, We'll be learning the basics of Technical Writing on GitHub with Jordan Stanchev. It promises to be fun.
 # Exercises
 We'll be creating the following today:  
 1. A new repository on GitHub.  
