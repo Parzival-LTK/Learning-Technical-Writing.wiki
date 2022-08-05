@@ -30,4 +30,18 @@ Here's how one goes about creating a new title and subtitle on your Wiki page:
 - Heading 1 defines your titles, and Heading 2, your subtitles.
 ## Creating a Table   
 Here, we'll learn how to create a table on GitHub Wiki:
-- First off, 
+  
+Below is the syntax for table creation on GitHub Wiki.  
+
+"| Table Header 1 | Table Header 2 | Table Header 3 | Table Header 4 |  
+--- | --- | --- | ---  
+| Table Content Row 1-Column 1 | Table Content Row 1-Column 2 | Table Content Row 1-Column 3 | Table Content Row 1-Column 4 |  
+| Table Content Row 2-Column 1 | Table Content Row 2-Column 2 | Table Content Row 2-Column 3 | Table Content Row 2-Column 4 |   
+| Table Content Row 3-Column 1 | Table Content Row 3-Column 2 | Table Content Row 3-Column 3 | Table Content Row 3-Column 4 |"
+
+Now, let's show it in Table form:
+| Table Header 1 | Table Header 2 | Table Header 3 | Table Header 4 |
+--- | --- | --- | ---
+| Table Content Row 1-Column 1 | Table Content Row 1-Column 2 | Table Content Row 1-Column 3 | Table Content Row 1-Column 4 |
+| Table Content Row 2-Column 1 | Table Content Row 2-Column 2 | Table Content Row 2-Column 3 | Table Content Row 2-Column 4 |
+| Table Content Row 3-Column 1 | Table Content Row 3-Column 2 | Table Content Row 3-Column 3 | Table Content Row 3-Column 4 |
